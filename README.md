@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Moore FSM Dual Sequence Detector — Binary Pattern Recognition Through Sequential Logic Design" width="100%">
+  <img src="assets/banner.svg" alt="Moore FSM Dual Sequence Detector — Binary Pattern Recognition Through Sequential Logic Design" width="100%">
 </p>
 
 <p align="center">
@@ -83,7 +83,7 @@ The circuit receives a **serial binary input** $x$ one bit per clock pulse and d
 ## 3. Moore FSM Architecture
 
 <p align="center">
-  <img src="assets/fsm-architecture.png" alt="Moore FSM architecture: serial input, next-state logic, JK flip-flop state register, Moore output and state display" width="92%">
+  <img src="assets/fsm-architecture.svg" alt="Moore FSM architecture: serial input, next-state logic, JK flip-flop state register, Moore output and state display" width="92%">
   <br><sub>Generated illustration of the architecture described in the report.</sub>
 </p>
 
@@ -149,7 +149,7 @@ Next state for each present state and input, following the report's state table 
 ## 6. State Diagram
 
 <p align="center">
-  <img src="assets/state-diagram.png" alt="State transition diagram of the Moore FSM with states A to F" width="92%">
+  <img src="assets/state-diagram.svg" alt="State transition diagram of the Moore FSM with states A to F" width="92%">
 </p>
 
 The same machine as a Mermaid diagram (states show the output $Y$ and the encoding):
@@ -271,7 +271,7 @@ IC types are as labelled in the report's simulation circuit.
 </div>
 
 <p align="center">
-  <img src="assets/circuit-overview.png" alt="IC inventory of the circuit" width="92%">
+  <img src="assets/circuit-overview.svg" alt="IC inventory of the circuit" width="92%">
   <br><sub>Generated illustration — IC inventory read from the report; not a wiring diagram.</sub>
 </p>
 
@@ -286,7 +286,7 @@ Combinational gates implement Equations (1)–(6) from Section 8, and the serial
 ## 11. System Workflow
 
 <p align="center">
-  <img src="assets/workflow.png" alt="Design workflow from specification to hardware test" width="100%">
+  <img src="assets/workflow.svg" alt="Design workflow from specification to hardware test" width="100%">
 </p>
 
 **Operation on the trainer board**
@@ -393,9 +393,10 @@ Proposed in the report:
 
 | Name | Role |
 |:---:|:---:|
-| Abdur Rehman | Group Leader |
-| Yazdaan Ali Mirza | Member |
 | Ataifa Faisal | Member |
+| Yazdaan Ali Mirza | Member |
+| Abdur Rehman | Group Leader |
+
 </div>
 
 ---
