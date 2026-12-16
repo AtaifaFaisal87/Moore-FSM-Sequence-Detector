@@ -282,13 +282,13 @@ IC types are as labelled in the report's simulation circuit.
 | TTL clock | — | Continuous clock from the trainer board |
 | LED | — | Indicates the output $Y$ |
 | Seven-segment display (optional) | — | Shows the current state value, converted to BCD |
-| Digital logic trainer | 1 | Breadboard, power, clock and display (an IDL-800A Digital Lab is visible in the photographs) |
+| Digital logic trainer | 1 | Breadboard, power, clock and display |
 
 </div>
 
 <p align="center">
   <img src="assets/circuit-overview.png" alt="IC inventory of the circuit" width="92%">
-  <br><sub>Generated illustration — IC inventory read from Figure 2 of the report; not a wiring diagram.</sub>
+  <br><sub>Generated illustration — IC inventory read from the report; not a wiring diagram.</sub>
 </p>
 
 ---
@@ -318,7 +318,7 @@ The terminals labelled in the diagram are `clk`, `Q0`, `Q1`, `Q2` and `Y`. One 7
 
 ## 12. Simulation and Verification
 
-The report documents the **simulation circuit** (Figure 2), built from the same ICs and equations used on the trainer board. Design consistency is supported by the report's three linked artefacts: the state diagram (Figure 1), the state and excitation table (Table 2), and the simplified equations (Table 3).
+The report documents the **simulation circuit**, built from the same ICs and equations used on the trainer board. Design consistency is supported by the report's three linked artefacts: the state diagram (Figure 1), the state and excitation table (Table 2), and the simplified equations (Table 3).
 
 The report does not include simulation waveforms or logs, so none are shown here.
 
@@ -330,7 +330,7 @@ The report shows the trainer board after each of the two target sequences.
 
 <div align="center">
 
-| Test input | Expected final state (from Table 1 and Table 2) | Seven-segment display in the photograph |
+| Test input | Expected final state (from Table 1 and Table 2) | Seven-segment display reading |
 |:---:|:---:|:---:|
 | `101` | F (`100`, decimal 4), $Y = 1$ | 4 |
 | `110` | E (`101`, decimal 5), $Y = 1$ | 5 |
@@ -385,10 +385,10 @@ Moore-FSM-Sequence-Detector/
 | State assignment | Complete | Table 1 |
 | State table and excitation table | Complete | Table 2 |
 | Boolean simplification | Complete | Equations (1)–(6), Table 3 |
-| Circuit design | Complete | Simulation circuit, Figure 2 |
-| Hardware implementation | Complete | Trainer-board photographs, Figures 3–4 |
-| Testing and verification | Complete for `101` and `110` | Figures 3–4 |
-| Optional state display | Implemented | Seven-segment display visible in Figures 3–4 |
+| Circuit design | Complete | Simulation circuit in the report |
+| Hardware implementation | Complete | Trainer-board build in the report |
+| Testing and verification | Complete for `101` and `110` | Trainer-board test results in the report |
+| Optional state display | Implemented | Described in the report |
 | Documentation | Complete | `documentation/project-report.docx` |
 
 </div>
