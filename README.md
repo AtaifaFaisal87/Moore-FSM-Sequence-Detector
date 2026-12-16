@@ -413,9 +413,9 @@ Proposed in the report:
 
 | Name | Role |
 |:---:|:---:|
-| Ataifa Faisal | Member |
-| Yazdaan Ali Mirza | Member |
 | Abdur Rehman | Group Leader |
+| Yazdaan Ali Mirza | Member |
+| Ataifa Faisal | Member |
 
 </div>
 
