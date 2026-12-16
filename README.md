@@ -349,14 +349,16 @@ The displayed values agree with the state assignment.
 ```text
 Moore-FSM-Sequence-Detector/
 ├── assets/
-│   ├── banner.png / banner.svg
-│   ├── state-diagram.png / .svg
-│   ├── fsm-architecture.png / .svg
-│   ├── workflow.png / .svg
-│   ├── circuit-overview.png / .svg
-│   └── hardware-overview.png / .svg
-├── documentation/
-│   └── project-report.docx
+│   ├── banner.svg
+│   ├── state-diagram.svg
+│   ├── fsm-architecture.svg
+│   ├── workflow.svg
+│   ├── circuit-overview.svg
+│   └── hardware-overview.svg
+├── project-report.pdf
+├── Circuit Design.png
+├── output sequence 101.png
+├── output sequence 110.png
 └── README.md
 ```
 
