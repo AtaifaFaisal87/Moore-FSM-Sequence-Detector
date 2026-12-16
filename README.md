@@ -281,6 +281,11 @@ IC types are as labelled in the report's simulation circuit.
 
 Combinational gates implement Equations (1)–(6) from Section 8, and the serial input $x$ is applied externally. One 7473 carries the $J_0$/$J_1$ flip-flops and the second carries $J_2$. The terminals labelled in the simulation circuit are `clk`, `Q0`, `Q1`, `Q2` and `Y`.
 
+<p align="center">
+  <img src="assets/hardware-overview.svg" alt="Schematic illustration of the circuit layout on the digital logic trainer" width="92%">
+  <br><sub>Generated schematic illustration of the trainer-board layout — not a photograph of the build.</sub>
+</p>
+
 ---
 
 ## 11. System Workflow
@@ -331,6 +336,7 @@ The displayed values agree with the state assignment.
 | [Architecture](assets/fsm-architecture.png) | Generated illustration |
 | [Workflow](assets/workflow.png) | Generated illustration |
 | [Circuit overview](assets/circuit-overview.png) | Generated illustration |
+| [Hardware overview](assets/hardware-overview.png) | Generated illustration |
 
 </div>
 
@@ -347,7 +353,8 @@ Moore-FSM-Sequence-Detector/
 │   ├── state-diagram.png / .svg
 │   ├── fsm-architecture.png / .svg
 │   ├── workflow.png / .svg
-│   └── circuit-overview.png / .svg
+│   ├── circuit-overview.png / .svg
+│   └── hardware-overview.png / .svg
 ├── documentation/
 │   └── project-report.docx
 └── README.md
@@ -393,9 +400,9 @@ Proposed in the report:
 
 | Name | Role |
 |:---:|:---:|
-| Ataifa Faisal | Member |
-| Yazdaan Ali Mirza | Member |
 | Abdur Rehman | Group Leader |
+| Yazdaan Ali Mirza | Member |
+| Ataifa Faisal | Member |
 
 </div>
 
