@@ -1,6 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Moore FSM Dual Sequence Detector — Binary Pattern Recognition Through Sequential Logic Design" width="100%">
-</p>
+  <img src="assets/banner.png" alt="Moore FSM Dual Sequence Detector — Binary Pattern Recognition Through Sequential Logic Design" width="100%"></p>
 
 <p align="center">
   A Moore finite state machine that recognises the serial binary patterns <b><code>101</code></b> and <b><code>110</code></b>,<br>
