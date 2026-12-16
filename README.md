@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Moore FSM Dual Sequence Detector — Binary Pattern Recognition Through Sequential Logic Design" width="100%"></p>
+  <img src="assets/banner.png" alt="Moore FSM Dual Sequence Detector — Binary Pattern Recognition Through Sequential Logic Design" width="100%">
+</p>
 
 <p align="center">
   A Moore finite state machine that recognises the serial binary patterns <b><code>101</code></b> and <b><code>110</code></b>,<br>
@@ -53,23 +54,6 @@ The circuit receives a **serial binary input** $x$ one bit per clock pulse and d
 - Derive and simplify the JK flip-flop input equations, treating the unused codes `110` and `111` as don't-cares.
 - Build the circuit from 7473 JK flip-flops and basic logic gates, and verify it on a trainer board.
 
-**Project snapshot**
-
-<div align="center">
-
-| | |
-|---|---|
-| Machine type | Moore FSM |
-| Detected patterns | `101`, `110` |
-| States | 6 valid states, A–F |
-| State variables | 3 ($Q_2, Q_1, Q_0$) |
-| Memory elements | 7473 JK flip-flops, negative-edge triggered |
-| Reset | Active-LOW asynchronous clear → state A |
-| Clock | Continuous TTL clock available on the trainer board |
-| Output indication | LED for $Y$; optional seven-segment display of the current state |
-
-</div>
-
 ---
 
 ## 2. Core Functionality
@@ -87,7 +71,8 @@ The circuit receives a **serial binary input** $x$ one bit per clock pulse and d
 | JK flip-flop implementation | 7473 JK flip-flops store the state |
 | Negative-edge operation | State changes on the falling edge of the clock |
 | Asynchronous reset | Active-LOW clear returns the FSM to state A |
-| Binary detection output | $Y = 1$ for either sequence, otherwise $Y = 0$ |
+| Clock | Continuous TTL clock available on the trainer board |
+| Binary detection output | $Y = 1$ for either sequence, otherwise $Y = 0$; shown on an LED |
 
 </div>
 
@@ -129,14 +114,14 @@ Exact encodings from the report (Table 1). The unused codes `110` and `111` are 
 
 <div align="center">
 
-| State | $Q_2$ | $Q_1$ | $Q_0$ | Decimal value | $Y$ |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| **A** | 0 | 0 | 0 | 0 | 0 |
-| **B** | 0 | 0 | 1 | 1 | 0 |
-| **C** | 0 | 1 | 1 | 3 | 0 |
-| **D** | 0 | 1 | 0 | 2 | 0 |
-| **E** | 1 | 0 | 1 | 5 | 1 |
-| **F** | 1 | 0 | 0 | 4 | 1 |
+| State | $Q_2$ | $Q_1$ | $Q_0$ | Decimal value |
+|:---:|:---:|:---:|:---:|:---:|
+| **A** | 0 | 0 | 0 | 0 |
+| **B** | 0 | 0 | 1 | 1 |
+| **C** | 0 | 1 | 1 | 3 |
+| **D** | 0 | 1 | 0 | 2 |
+| **E** | 1 | 0 | 1 | 5 |
+| **F** | 1 | 0 | 0 | 4 |
 
 </div>
 
@@ -260,7 +245,7 @@ $$
 
 **Consistency check.** While preparing this README, every specified (non-X) $J$/$K$ entry of Table 2 was checked against Equations (1)–(6), and the next states they produce match Table 2 for all twelve valid state/input combinations.
 
-**Output.** The report does not list a separate output equation. Table 2 shows $Y = 1$ only in states E (`101`) and F (`100`), the two states with $Q_2 = 1$.
+**Output.** The report does not list a separate output equation. In Table 2, $Y = 1$ exactly when $Q_2 = 1$.
 
 ---
 
@@ -294,9 +279,7 @@ IC types are as labelled in the report's simulation circuit.
 
 ## 10. Circuit Design and Implementation
 
-The sequential circuit is built from 7473 JK flip-flops that store $Q_2$, $Q_1$ and $Q_0$. Combinational gates implement the JK input equations of Section 8. The serial input $x$ is applied externally, the flip-flops are negative-edge triggered, and the active-LOW asynchronous clear resets the circuit to state A. The output $Y$ is indicated by an LED.
-
-The terminals labelled in the diagram are `clk`, `Q0`, `Q1`, `Q2` and `Y`. One 7473 carries the $J_0$/$J_1$ flip-flops and the second carries $J_2$.
+Combinational gates implement Equations (1)–(6) from Section 8, and the serial input $x$ is applied externally. One 7473 carries the $J_0$/$J_1$ flip-flops and the second carries $J_2$. The terminals labelled in the simulation circuit are `clk`, `Q0`, `Q1`, `Q2` and `Y`.
 
 ---
 
@@ -317,9 +300,7 @@ The terminals labelled in the diagram are `clk`, `Q0`, `Q1`, `Q2` and `Y`. One 7
 
 ## 12. Simulation and Verification
 
-The report documents the **simulation circuit**, built from the same ICs and equations used on the trainer board. Design consistency is supported by the report's three linked artefacts: the state diagram (Figure 1), the state and excitation table (Table 2), and the simplified equations (Table 3).
-
-The report does not include simulation waveforms or logs, so none are shown here.
+The report documents a **simulation circuit** built from the same ICs and equations used on the trainer board. The report does not include simulation waveforms or logs, so none are shown here.
 
 ---
 
@@ -415,7 +396,6 @@ Proposed in the report:
 | Abdur Rehman | Group Leader |
 | Yazdaan Ali Mirza | Member |
 | Ataifa Faisal | Member |
-
 </div>
 
 ---
@@ -428,4 +408,4 @@ This project was completed as a Complex Engineering Activity for **Digital Logic
 
 ## 20. Conclusion
 
-The project takes a two-pattern detection problem from specification to a working circuit: a six-state Moore FSM, a three-bit state assignment, JK excitation values with don't-cares for the unused codes, six simplified J/K equations, and a gate-level circuit built on a trainer board. The trainer-board results for `101` and `110` agree with the designed state assignment, and the report records clear directions for extension, from a reconfigurable detector to an FPGA version.
+The trainer-board results for `101` and `110` agree with the designed state assignment, confirming the path from specification to a working circuit. The report also outlines extensions, from a reconfigurable detector to an FPGA implementation.
